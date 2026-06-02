@@ -1,0 +1,13 @@
+[project]
+name = "mcp-client-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-groq>=1.1.2",
+    "langchain-mcp-adapters>=0.2.2",
+    "manim>=0.20.1",
+    "python-dotenv>=1.2.2",
+    "streamlit>=1.58.0",
+]
